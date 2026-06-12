@@ -31,7 +31,9 @@
 
 /* ============ Stat cards (summary) ============ */
 .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.stat-card { border: 0.5px solid var(--gray-300); border-radius: var(--radius-lg); padding: 14px; box-shadow: var(--shadow); }
+.stat-card { position: relative; border: 0.5px solid var(--gray-300); border-radius: var(--radius-lg); padding: 14px; box-shadow: var(--shadow); }
+.stat-card .card-ic { position: absolute; top: 11px; right: 12px; font-size: 22px; line-height: 1; }
+.stat-card.hero .card-ic { font-size: 30px; top: 14px; right: 16px; }
 .stat-card .label { font-size: 12.5px; font-weight: 600; color: var(--gray-500); }
 .stat-card .value { font-size: 24px; font-weight: 800; margin-top: 2px; letter-spacing: -0.4px; }
 .stat-card.hero { grid-column: 1 / -1; background: var(--orange); color: #FFFFFF; border: none; }

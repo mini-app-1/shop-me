@@ -30,11 +30,13 @@ function render() {
   const isToday = ($('datePick').value || todayStr()) === todayStr();
   $('dayStats').innerHTML = `
     <div class="stat-card">
+      <span class="card-ic">🧾</span>
       <div class="label">ออเดอร์${isToday ? 'วันนี้' : ''}</div>
       <div class="value">${dayOrders.length}</div>
       <div class="small muted">กำไร ${baht(profit)} ฿</div>
     </div>
     <div class="stat-card">
+      <span class="card-ic">💵</span>
       <div class="label">รายได้${isToday ? 'วันนี้' : ''}</div>
       <div class="value orange">${baht(revenue)} ฿</div>
       <div class="small muted">${dayOrders.reduce((sum, o) => sum + o.items.reduce((x, i) => x + i.qty, 0), 0)} หน่วยขาย</div>

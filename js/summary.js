@@ -23,25 +23,30 @@ function render() {
 
   $('stats').innerHTML = `
     <div class="stat-card hero">
+      <span class="card-ic">💰</span>
       <div class="label">กำไรขั้นต้น (ยอดขาย − ต้นทุนตามสูตร)</div>
       <div class="value">${baht(grossProfit)} ฿</div>
     </div>
     <div class="stat-card">
+      <span class="card-ic">💵</span>
       <div class="label">ยอดขาย</div>
       <div class="value">${baht(revenue)} ฿</div>
       <div class="small muted">${orderCount} ออเดอร์</div>
     </div>
     <div class="stat-card">
+      <span class="card-ic">🧮</span>
       <div class="label">ต้นทุนขาย</div>
       <div class="value">${baht(cogs)} ฿</div>
       <div class="small muted">ตามสูตรที่ผูกไว้</div>
     </div>
     <div class="stat-card">
+      <span class="card-ic">📦</span>
       <div class="label">ยอดซื้อวัตถุดิบ</div>
       <div class="value">${baht(purchaseTotal)} ฿</div>
       <div class="small muted">${purchases.length} รายการ</div>
     </div>
     <div class="stat-card">
+      <span class="card-ic">💸</span>
       <div class="label">กำไรตามเงินสด</div>
       <div class="value ${cashProfit >= 0 ? '' : 'red'}">${baht(cashProfit)} ฿</div>
       <div class="small muted">ยอดขาย − ยอดซื้อ</div>
